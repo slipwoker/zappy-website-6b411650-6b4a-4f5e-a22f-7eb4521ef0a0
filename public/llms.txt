@@ -1,0 +1,59 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+שטר מציעה את מגוון הטלפונים המתקדמים ביותר במחירים שלא תמצאו בשום מקום אחר. קניית טלפון חדש במחיר טוב מעולם לא הייתה קלה וחכמה כל כך. כנסו עכשיו וגלו את ההצעה שלנו!
+
+### הורדות ותמיכה
+https://example.com/downloads-support
+מחפשים הורדת גרסאות אפליקציות בישראל? באזור ההורדות של שטר תמצאו קושחות, עדכוני מערכת וגרסאות תוכנה ייעודיות לכל דגם. תמיכה מקצועית זמינה עבורכם בכל שלב — הורידו עכשיו!
+
+### אודות החברה
+https://example.com/about
+שטר היא חברה ישראלית חדשנית בתחום הסלולר והאלקטרוניקה הצרכנית, עם מחויבות עמוקה לאיכות, שירות ומחירים הוגנים. גלו מי אנחנו, מה מניע אותנו ולמה אלפי לקוחות בוחרים בנו שוב ושוב.
+
+### צור קשר
+https://example.com/contact
+יש לכם שאלה על מוצר, צריכים עזרה בהורדת גרסה או רוצים לקבל הצעת מחיר על קניית טלפון חדש במחיר טוב? צוות שטר כאן בשבילכם — צרו קשר עכשיו ונשמח לעזור בכל עניין!
+
+### Products
+https://example.com/products
+המוצרים שלנו - שטר
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - שטר
+
+### Category
+https://example.com/category/:slug
+מוצרים - שטר
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
